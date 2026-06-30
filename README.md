@@ -2,7 +2,7 @@
 
 Visualize vite bundle, like [webpack-bundle-analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer).
 
-A wrapper of  [rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer).
+A wrapper of [rollup-plugin-visualizer](https://github.com/btd/rollup-plugin-visualizer).
 
 > In most scenarios you shouldn't need this library, the recommended solution is to add
 `rollup-plugin-visualizer` directly to your vite configuration. However, if you are using
@@ -31,7 +31,7 @@ Usage:
 
 Options:
   -h, --help                Display this message
-  --template -t <template>  Template to use, options are "raw-data" (JSON), "treemap", "list", "sunburst" and "network" (default: treemap)
+  --template -t <template>  Template to use, options are "raw-data" (JSON), "treemap", "treemap-3d", "list", "sunburst" and "network" (default: treemap)
   --output -o <filepath>    Output file path, should be "**/*.html" or "**/*.json" (default: /var/folders/lb/9tn84c8x42nctvbs1fb3vxd40000gn/T/tmp-20782-nmqZuvXaZNxh/stats.html)
   --open <open>             Should open browser after generated, except when template is "json" (default: true)
   --config -c <file>        Use specified vite config file
